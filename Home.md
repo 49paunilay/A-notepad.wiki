@@ -169,4 +169,3 @@ public class MainActivity extends AppCompatActivity {
 
 
 
-Please ignore the red lines
